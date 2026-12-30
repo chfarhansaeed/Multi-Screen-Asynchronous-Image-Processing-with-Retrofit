@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Dog &amp; Cat Image App</string>
+    <string name="title_dog_screen">Dog Image (Screen 1)</string>
+    <string name="title_cat_screen">Cat Image (Screen 2)</string>
+    <string name="btn_apply_filter">Apply Filter</string>
+    <string name="btn_next_cat">Next Screen (Cat)</string>
+    <string name="btn_back_dog">Back to Dog</string>
+    <string name="dog_image_desc">Downloaded dog image</string>
+    <string name="cat_image_desc">Downloaded cat image</string>
+</resources>
